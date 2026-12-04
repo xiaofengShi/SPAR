@@ -113,9 +113,6 @@ pip install graphviz
 # 2. pip install graphviz
 ```
 
-Preview:
-![graph tree](./figs/graph_example.png)
-
 ## 📈 Experimental Results
 
 ![main result](./figs/spar_main_result.png)
@@ -186,3 +183,8 @@ Issues and Pull Requests are welcome to help improve the SPAR system!
 ---
 
 > **Note**: Ensure you have sufficient API quota for Large Language Model calls. It's recommended to test the system performance on small-scale data first.
+
+## Author & Related Work
+
+Maintained by [Xiaofeng Shi](https://xiaofengshi.com/) (Beijing Academy of Artificial Intelligence, BAAI).  
+Related multi-agent research: [SciSage / SurveyScope](https://github.com/FlagOpen/SciSage) · [Research Index](https://xiaofengshi.com/research/#work-spar) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)
